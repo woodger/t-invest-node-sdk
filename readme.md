@@ -12,7 +12,7 @@
 
 ## Установить модуль
 
-Чтобы использовать `@woodger/t-invest-node-sdk` в своём проекте, выполните:
+Добавьте SDK в зависимости проекта.
 
 ```sh
 npm install @woodger/t-invest-node-sdk
