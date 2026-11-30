@@ -93,9 +93,7 @@ describe('createSdkClient', () => {
       let receivedRequestId: string | undefined;
 
       server.add(payloadServiceDefinition, {
-        async getPayload(request, context) {
-          void request;
-
+        async getPayload(_request, context) {
           receivedAuthorization = context.metadata.get('Authorization');
           receivedAppName = context.metadata.get('x-app-name');
           receivedRequestId = context.metadata.get('x-request-id');
