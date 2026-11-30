@@ -6,7 +6,10 @@
 ## Начать работу с SDK
 
 - [README](../readme.md) — установить модуль и выполнить первый запрос.
-- [Примеры](./examples/index.md) — выбрать сценарий для запросов, потоков, ошибок или тестирования.
+- [Первый запрос](https://woodger.org/ru/t-invest-node-sdk/examples/getting-started) — проверить подключение и получить список счетов.
+- [Потоки и отмена](https://woodger.org/ru/t-invest-node-sdk/examples/streams-and-cancellation) — подписаться на события и завершить чтение через `AbortSignal`.
+- [Тестовый gRPC-сервер](https://woodger.org/ru/t-invest-node-sdk/examples/testing-with-service-definitions) — проверить приложение без подключения к брокеру.
+- [Все примеры на сайте проекта](https://woodger.org/ru/t-invest-node-sdk/examples).
 - [CHANGELOG](../CHANGELOG.md) — история версий и миграция.
 
 ## Выполнить команду CLI

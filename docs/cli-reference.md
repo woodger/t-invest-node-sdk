@@ -131,7 +131,7 @@ CLI не генерирует ключи идемпотентности авто
 
 - `sdk.instruments.options` - устарел в сгенерированном контракте; вместо него используется `instrument option list` / `sdk.instruments.optionsBy`.
 
-Совместимость `--figi` и полей риска описана в руководстве [Устаревшие поля провайдера](./examples/deprecated-fields.md#сохранить-совместимость-cli).
+Совместимость `--figi` и полей риска описана в руководстве [Устаревшие поля провайдера](https://woodger.org/ru/t-invest-node-sdk/examples/deprecated-fields#сохранить-совместимость-cli).
 
 ## Перейти к связанной задаче
 

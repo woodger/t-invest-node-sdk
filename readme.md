@@ -43,16 +43,16 @@ finally {
 
 ## Выбрать следующий сценарий
 
-- [Получить список счетов и закрыть SDK](docs/examples/getting-started.md) — выбрать счёт для следующего запроса.
-- [Выполнить связанные одиночные gRPC-запросы](docs/examples/unary-calls.md) — получить портфель, свечи или активные сигналы.
-- [Читать и завершать поток](docs/examples/streams-and-cancellation.md) — подписаться на события и отменить чтение через `AbortSignal`.
-- [Восстановить поток закрытых свечей](docs/examples/market-data-recovery.md) — повторно подключиться и догрузить историю после разрыва.
-- [Обработать ошибки и закрыть SDK](docs/examples/errors-and-lifecycle.md) — различить причины ошибки и принять решение о повторе.
-- [Ограничить частоту одиночных gRPC-запросов](docs/examples/unary-limits.md) — подключить готовый ограничитель или изменить квоты экземпляра.
-- [Проверить приложение с тестовым gRPC-сервером](docs/examples/testing-with-service-definitions.md) — выполнить интеграционный тест без брокера.
+- [Получить список счетов и закрыть SDK](https://woodger.org/ru/t-invest-node-sdk/examples/getting-started) — выбрать счёт для следующего запроса.
+- [Выполнить связанные одиночные gRPC-запросы](https://woodger.org/ru/t-invest-node-sdk/examples/unary-calls) — получить портфель, свечи или активные сигналы.
+- [Читать и завершать поток](https://woodger.org/ru/t-invest-node-sdk/examples/streams-and-cancellation) — подписаться на события и отменить чтение через `AbortSignal`.
+- [Восстановить поток закрытых свечей](https://woodger.org/ru/t-invest-node-sdk/examples/market-data-recovery) — повторно подключиться и догрузить историю после разрыва.
+- [Обработать ошибки и закрыть SDK](https://woodger.org/ru/t-invest-node-sdk/examples/errors-and-lifecycle) — различить причины ошибки и принять решение о повторе.
+- [Ограничить частоту одиночных gRPC-запросов](https://woodger.org/ru/t-invest-node-sdk/examples/unary-limits) — подключить готовый ограничитель или изменить квоты экземпляра.
+- [Проверить приложение с тестовым gRPC-сервером](https://woodger.org/ru/t-invest-node-sdk/examples/testing-with-service-definitions) — выполнить интеграционный тест без брокера.
 - [Выполнить команду CLI](docs/cli-reference.md) — передать аргументы, получить вывод и код завершения.
 
-Другие примеры работы с SDK см. [раздел с примерами](docs/examples/index.md). Настройки TLS и квот, а также материалы для разработки [документация API](docs/index.md).
+Другие примеры работы с SDK см. [Примеры на сайте проекта](https://woodger.org/ru/t-invest-node-sdk/examples). Настройки TLS и квот, а также материалы для разработки [документация API](docs/index.md).
 
 ## Лицензия
 
