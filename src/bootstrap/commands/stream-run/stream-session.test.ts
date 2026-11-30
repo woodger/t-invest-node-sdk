@@ -32,9 +32,7 @@ async function collectOutput(output: AsyncIterable<string>): Promise<string> {
 }
 
 function waitUntilAborted(signal: AbortSignal): Promise<never> {
-  return new Promise<never>((resolve, reject) => {
-    void resolve;
-
+  return new Promise<never>((_resolve, reject) => {
     const rejectWithReason = () => {
       reject(
         signal.reason instanceof Error
@@ -104,9 +102,7 @@ function createTestSdk(overrides: TestSdkOverrides): StreamRunSdk {
 
 async function withDeadline<T>(promise: Promise<T>, timeoutMs = 500): Promise<T> {
   let timeout: ReturnType<typeof setTimeout> | undefined;
-  const deadline = new Promise<never>((resolve, reject) => {
-    void resolve;
-
+  const deadline = new Promise<never>((_resolve, reject) => {
     timeout = setTimeout(() => {
       reject(new Error(`Expected operation to finish within ${timeoutMs} ms`));
     }, timeoutMs);

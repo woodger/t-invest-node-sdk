@@ -49,7 +49,7 @@ function orderState(overrides: Partial<OrderState> = {}): OrderState {
 
 describe('sandbox-order-state command', () => {
   describe('createSandboxOrderStateCommand', () => {
-    test('calls getSandboxOrderState and closes sdk', async () => {
+    test('passes the order date to getSandboxOrderState and closes sdk', async () => {
       let receivedOptions: TInvestOptions | undefined;
       let receivedRequest: GetOrderStateRequest | undefined;
       let closeCalls = 0;
@@ -80,6 +80,7 @@ describe('sandbox-order-state command', () => {
           '--endpoint=localhost:50051',
           '--account-id=sandbox-account-id',
           '--order-id=sandbox-order-id',
+          '--order-date=2026-06-19T10:00:00Z',
           '--format=json'
         ],
         undefined
@@ -92,7 +93,8 @@ describe('sandbox-order-state command', () => {
       assert.deepEqual(receivedRequest, {
         accountId: 'sandbox-account-id',
         orderId: 'sandbox-order-id',
-        priceType: PriceType.PRICE_TYPE_UNSPECIFIED
+        priceType: PriceType.PRICE_TYPE_UNSPECIFIED,
+        orderDate: new Date('2026-06-19T10:00:00.000Z')
       });
       assert.equal(closeCalls, 1);
       assert.equal(JSON.parse(output).orderId, 'sandbox-order-id');

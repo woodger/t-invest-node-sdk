@@ -38,6 +38,8 @@ const tableFormatOption =
 const csvFormatOption = '--format=json|csv      Output format (default: json)';
 const jsonlFormatOption =
   '--format=jsonl         Output format (default: jsonl)';
+const orderDateOption =
+  '--order-date=ISO       Order submission time in RFC 3339 with timezone';
 
 const operationPageOptions = [
   '--instrument-id=ID    Optional FIGI or instrument UID filter',
@@ -911,6 +913,7 @@ export const commandHelp = {
     ],
     optional: [
       ...sdkConnectionOptions,
+      orderDateOption,
       tableFormatOption
     ],
     environment: sdkEnvironment,
@@ -1358,6 +1361,7 @@ export const commandHelp = {
     ],
     optional: [
       ...sdkConnectionOptions,
+      orderDateOption,
       tableFormatOption
     ],
     environment: sdkEnvironment,
