@@ -33,6 +33,7 @@
 - [Заметки по Clean Architecture](./clean-architecture/index.md) — определить границы команд, отчётов, форматирования и вывода.
 - [Разработка и выпуск версии](https://github.com/woodger/t-invest-node-sdk/blob/main/docs/development.md) — обновление proto и генерация TypeScript.
 - [Источник контрактов](../contracts/upstream.json) — закреплённые версия и коммит T-Invest API.
-- [Политики проекта](./policy/index.md) — правила внесения изменений.
+- [Единый стандарт woodger](https://woodger.org/development) — общие политики разработки.
+- [Политики SDK](./policy/index.md) — правила этого репозитория.
 - [Политика документации](./policy/documentation-policy.md) — выбор источника истины и назначение документов.
 - [Roadmap](./roadmap.md) — варианты будущих изменений.
