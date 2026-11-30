@@ -21,7 +21,7 @@
 
 ## Настроить подключение и квоты
 
-- [Лимиты API](./limits-policy.md) — учесть квоты T-Invest при отправке запросов.
+- [Лимиты API](https://woodger.org/ru/t-invest-node-sdk/reference/limits) — учесть квоты T-Invest при отправке запросов.
 - [TLS-доверие](./tls-policy.md) — передать собственные корневые сертификаты.
 - [Встроенный CA](./bundled-ca.md) — проверить происхождение и обновить встроенный сертификат.
 - [Публичные экспорты](../src/index.ts) — найти точные имена импортируемых типов и сервисов.
@@ -34,6 +34,4 @@
 - [Разработка и выпуск версии](https://github.com/woodger/t-invest-node-sdk/blob/main/docs/development.md) — обновление proto и генерация TypeScript.
 - [Источник контрактов](../contracts/upstream.json) — закреплённые версия и коммит T-Invest API.
 - [Единый стандарт woodger](https://woodger.org/development) — общие политики разработки.
-- [Политики SDK](./policy/index.md) — правила этого репозитория.
-- [Политика документации](./policy/documentation-policy.md) — выбор источника истины и назначение документов.
 - [Roadmap](./roadmap.md) — варианты будущих изменений.
