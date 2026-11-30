@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/%40woodger%2Ft-invest-node-sdk.svg)](https://www.npmjs.com/package/@woodger/t-invest-node-sdk) [![node](https://img.shields.io/node/v/%40woodger%2Ft-invest-node-sdk.svg)](https://www.npmjs.com/package/@woodger/t-invest-node-sdk) [![types](https://img.shields.io/npm/types/%40woodger%2Ft-invest-node-sdk.svg)](https://www.npmjs.com/package/@woodger/t-invest-node-sdk) [![license](https://img.shields.io/npm/l/%40woodger%2Ft-invest-node-sdk.svg)](LICENSE)
 
-Модуль на [TypeScript](https://www.typescriptlang.org/) для T-Invest API. SDK предоставляет типизированный доступ ко всем одиночным и потоковым gRPC-методам из закреплённых proto-контрактов и включает CLI.
+Модуль на [TypeScript](https://www.typescriptlang.org/) для T-Invest API. SDK предоставляет типизированный доступ ко всем gRPC-методам из закреплённых proto-контрактов и включает CLI. В сборке реализованы 107 gRPC-методов в 11 сервисах — 100 одиночных и 7 потоковых.
 
 Официальные ресурсы T-Invest:
 
@@ -12,7 +12,7 @@
 
 ## Установить модуль
 
-Добавьте SDK в зависимости проекта.
+Чтобы использовать `sdk` в своём проекте, выполните:
 
 ```sh
 npm install @woodger/t-invest-node-sdk
@@ -22,7 +22,6 @@ npm install @woodger/t-invest-node-sdk
 
 Замените `YOUR_TOKEN` своим токеном доступа.
 
-`main.ts`
 
 ```ts
 import { TInvestNodeSDK } from '@woodger/t-invest-node-sdk';
@@ -58,4 +57,6 @@ finally {
 
 Проект является независимой реализацией и не имеет никакого отношения к T-Invest, T-Банку или их аффилированным лицам. Названия продуктов и компаний используются только для обозначения совместимости с публичным API.
 
-Собственный код SDK распространяется по [MIT](LICENSE). Для сторонних компонентов смотри полный текст [Apache License 2.0](LICENSE-APACHE-2.0).
+Собственный код SDK распространяется по [MIT](LICENSE).
+
+Для сторонних компонентов смотри полный текст [Apache License 2.0](LICENSE-APACHE-2.0).
