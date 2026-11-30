@@ -1,6 +1,6 @@
 # Разместить контракты и правила в `application`
 
-Используйте эту заметку, когда нужно решить, может ли код находиться в `application`. Она описывает допустимые контракты, отчёты и сервисы, а также границы с CLI и транспортом. В итоге слой не получает зависимости от `bootstrap` и инфраструктуры.
+Используйте эту заметку, когда нужно решить, может ли код находиться в `application`. Она описывает контракты, отчёты и сервисы этого слоя и объясняет, какие задачи выполняют CLI и транспорт. Так `application` остаётся независимым от `bootstrap` и инфраструктуры.
 
 Карта всех слоёв и направление зависимостей находятся в [архитектуре SDK](../architecture.md).
 
@@ -169,25 +169,25 @@ icore TerminalApp/Output
 | --- | --- | --- |
 | typed command options -> `TInvestOptions` | `bootstrap/args` | без изменений |
 | typed command options -> generated request DTO | command-local `cli.ts` или `request.mapper.ts`, `create*Request` | application use-case, если command перестает быть тонким adapter-ом |
-| generated unary response -> application report | `bootstrap/commands/*/reporter.ts` | CLI adapter или application use-case, зависит от выбранной границы |
+| generated unary response -> application report | `bootstrap/commands/*/reporter.ts` | CLI-адаптер для отчёта команды или сценарий приложения, если отчёт готовится по ходу сценария |
 | stream event -> command-local event contract | `bootstrap/commands/stream-run/reporter.ts` | application report, если contract потребуется вне CLI |
 | report/event contract -> command-specific output values | `bootstrap/commands/*/reporter.ts` | без изменений |
 | output values -> JSON/CSV/table | публичные `renderJson`, `renderCsv`, `renderCsvRow`, `renderTextTable` из `icore`, вызываемые reporter-ами | command-specific поля и структура остаются в reporter-е |
 | string/stream -> stdout | `icore` `TerminalApp`/`Output.write`, собираемые в `bootstrap/cli/runner.ts` | штатный normal output wiring остается в runner-е |
 | warning/error -> stderr | `icore` `Output.error`; project CLI/error policy владеет содержанием | без изменений |
 
-## Не смешивать границы слоёв
+## Как распределить задачи между слоями
 
-- передавать исходные аргументы CLI за границу `bootstrap`;
-- смешивать разбор исходных аргументов CLI и построение сгенерированного DTO запроса в одной функции;
-- форматировать пользовательский вывод внутри контракта отчёта приложения;
-- помещать форматирование JSON/CSV/таблиц в компонент записи stdout;
-- считать сгенерированный DTO стабильным контрактом вывода CLI;
-- создавать универсальный DTO только ради красивой структуры.
+- Исходные аргументы CLI остаются в `bootstrap`.
+- Разбирайте аргументы CLI и собирайте сгенерированный DTO запроса в отдельных функциях.
+- Отчёт приложения задаёт данные результата. За оформление отвечает CLI.
+- Передавайте в компонент записи stdout уже отформатированный результат.
+- Для стабильного вывода CLI используйте отдельный контракт. Сгенерированные DTO описывают обмен данными с провайдером.
+- Форму DTO определяет задача, в которой он используется.
 
-## Проверить границы `application`
+## Что описывает `application`
 
-- DTO и отчёты задают контракты на границах компонентов, а не модели предметной области.
+- DTO и отчёты описывают данные, которые компоненты передают друг другу.
 - Отчёты приложения стабильны и не зависят от транспорта.
 - `application` описывает контракт приложения, а не формат пользовательского вывода.
 - Преобразование данных провайдера или gRPC не должно попадать в чистые контракты приложения.

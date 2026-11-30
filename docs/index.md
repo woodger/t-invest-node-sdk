@@ -30,7 +30,7 @@
 ## Разрабатывать SDK
 
 - [Архитектура SDK](./architecture.md) — понять карту слоёв и ответственность компонентов.
-- [Заметки по Clean Architecture](./clean-architecture/index.md) — определить границы команд, отчётов, форматирования и вывода.
+- [Заметки по Clean Architecture](./clean-architecture/index.md) — проследить, как CLI выполняет команды, готовит отчёты, форматирует и записывает результат.
 - [Разработка и выпуск версии](https://github.com/woodger/t-invest-node-sdk/blob/main/docs/development.md) — обновление proto и генерация TypeScript.
 - [Источник контрактов](../contracts/upstream.json) — закреплённые версия и коммит T-Invest API.
 - [Единый стандарт woodger](https://woodger.org/development) — общие политики разработки.

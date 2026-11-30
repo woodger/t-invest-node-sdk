@@ -51,7 +51,7 @@ openssl x509 \
 
 Отпечаток относится к X.509-сертификату. Регрессионный тест [`src/infrastructure/transport/grpc/tls-root-certificates.test.ts`](https://github.com/woodger/t-invest-node-sdk/blob/main/src/infrastructure/transport/grpc/tls-root-certificates.test.ts) проверяет эти поля и признак CA.
 
-## Учесть границы распространения
+## Что известно о распространении сертификата
 
 Официальный источник публикует сертификат для установки в доверенные хранилища, а поставщик T-Invest API распространяет тот же сертификат внутри собственного SDK. На этих фактах основан выбранный способ поставки сертификата в модуле.
 
