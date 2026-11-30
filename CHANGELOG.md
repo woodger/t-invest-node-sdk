@@ -8,6 +8,10 @@
 
 ## [Не выпущено]
 
+### Исправлено
+
+- Команды `order show` и `sandbox order show` принимают `--order-date` и передают дату выставления заявки в gRPC-запросе.
+
 ### Изменено
 
 - Обновлены `@bufbuild/protobuf` до `2.17.0`, `nice-grpc` до `2.2.0`, `@types/node` до `26.6.11`, `oxlint` до `1.96.0`, `oxlint-tsgolint` до `7.0.2009` и `ts-proto` до `2.23.11`.

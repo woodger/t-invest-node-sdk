@@ -43,6 +43,9 @@ export function createOrderStateCommand(
         type: 'string',
         required: true
       },
+      'order-date': {
+        type: 'string'
+      },
       format: {
         type: 'string',
         choices: orderStateFormats,
