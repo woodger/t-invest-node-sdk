@@ -18,11 +18,12 @@ type VersionOptions = {
 
 export const cliName =
   't-invest-node-sdk' satisfies keyof typeof packageJson.bin;
+export const cliVersion = packageJson.version;
 
 export function isVersionRequested(options: VersionOptions): boolean {
   return options.version === true;
 }
 
 export function renderVersionInfo(): string {
-  return `${cliName} ${packageJson.version}\n`;
+  return `${cliName} ${cliVersion}\n`;
 }

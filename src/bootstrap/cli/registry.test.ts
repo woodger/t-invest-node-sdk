@@ -206,6 +206,7 @@ const preferredCommandNames = [
 const canonicalCommandNames = [
   ...preferredCommandNames,
   'stream run',
+  'mcp serve',
   'help',
   'version'
 ] as const;

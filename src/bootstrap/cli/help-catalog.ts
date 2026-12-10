@@ -1628,6 +1628,21 @@ export const commandHelp = {
       'Dynamic bidirectional request sources are not implemented.'
     ]
   },
+  'mcp serve': {
+    description: 'Serve read-only T-Invest tools over MCP stdio',
+    usage: [
+      't-invest-node-sdk mcp serve [options]'
+    ],
+    optional: sdkConnectionOptions,
+    environment: sdkEnvironment,
+    examples: [
+      't-invest-node-sdk mcp serve'
+    ],
+    notes: [
+      'Provides the list_accounts, get_last_prices and get_portfolio tools.',
+      'The MCP client launches this command and exchanges JSON-RPC messages over stdin and stdout.'
+    ]
+  },
   'dev compile-proto': {
     description: 'Generate TypeScript contracts from local proto files',
     usage: [
