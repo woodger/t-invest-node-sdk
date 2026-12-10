@@ -43,6 +43,7 @@ import { instrumentCommand } from '../commands/instrument/cli';
 import { lastPricesCommand } from '../commands/last-prices/cli';
 import { lastTradesCommand } from '../commands/last-trades/cli';
 import { marginAttributesCommand } from '../commands/margin-attributes/cli';
+import { mcpServeCommand } from '../commands/mcp-serve/cli';
 import { optionCommand } from '../commands/option/cli';
 import { optionsByCommand } from '../commands/options-by/cli';
 import { orderBookCommand } from '../commands/order-book/cli';
@@ -188,6 +189,7 @@ export const commandLineCommands = command.registry(
     defineCommandLineCommand(dividendsCommand),
     defineCommandLineCommand(tradingSchedulesCommand),
     defineCommandLineCommand(streamRunCommand),
+    defineCommandLineCommand(mcpServeCommand),
     defineCommandLineCommand(compileProtoCommand),
     defineCommandLineCommand(helpCommand),
     defineCommandLineCommand(versionCommand)

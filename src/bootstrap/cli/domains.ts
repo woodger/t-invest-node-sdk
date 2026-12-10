@@ -34,6 +34,7 @@ type CliPreferredPath = typeof cliPathAliases[number]['preferred'];
 export type CliCommandName =
   | CommandPathName<CliPreferredPath>
   | 'stream run'
+  | 'mcp serve'
   | 'help'
   | 'version';
 
@@ -62,6 +63,9 @@ export const cliDomains = {
   },
   stream: {
     description: 'Streaming API runners'
+  },
+  mcp: {
+    description: 'Model Context Protocol'
   },
   dev: {
     description: 'Developer tools'
